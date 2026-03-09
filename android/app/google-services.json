@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "948980893641",
+    "project_id": "taskmanagercsaa",
+    "storage_bucket": "taskmanagercsaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:948980893641:android:20efc901ee6b8dc3440a18",
+        "android_client_info": {
+          "package_name": "com.marken.task_flow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSv6I2wphypn18jzCJgiI10E92bAMWJtM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
